@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airplanes vs Ducks</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #1a1a2e;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <noscript>
+    <p>This game requires JavaScript to run.</p>
+  </noscript>
+  <div id="fallback-message" style="display:none; color:#fff; font-family:monospace; text-align:center; padding:40px;">
+    <h1>Airplanes vs Ducks</h1>
+    <p>This game requires a build server to run.</p>
+    <p>Please run: <code style="background:#333;padding:4px 8px;border-radius:4px;">npm install && npm run dev</code></p>
+    <p>Then open the URL shown in your terminal (usually http://localhost:5173)</p>
+  </div>
+  <script>
+    // Show fallback message if module imports fail (i.e., opened directly without Vite)
+    window.addEventListener('error', function(e) {
+      if (e.message && (e.message.includes('import') || e.message.includes('module'))) {
+        document.getElementById('fallback-message').style.display = 'block';
+      }
+    });
+  </script>
+  <script type="module" src="/src/main.js" onerror="document.getElementById('fallback-message').style.display='block'"></script>
+</body>
+</html>

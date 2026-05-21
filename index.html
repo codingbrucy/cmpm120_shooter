@@ -15,25 +15,18 @@
       overflow: hidden;
     }
   </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "phaser": "https://esm.sh/phaser@3.80.1"
+      }
+    }
+  </script>
 </head>
 <body>
   <noscript>
-    <p>This game requires JavaScript to run.</p>
+    <p style="color:#fff;font-family:monospace;padding:40px;">This game requires JavaScript to run.</p>
   </noscript>
-  <div id="fallback-message" style="display:none; color:#fff; font-family:monospace; text-align:center; padding:40px;">
-    <h1>Airplanes vs Ducks</h1>
-    <p>This game requires a build server to run.</p>
-    <p>Please run: <code style="background:#333;padding:4px 8px;border-radius:4px;">npm install && npm run dev</code></p>
-    <p>Then open the URL shown in your terminal (usually http://localhost:5173)</p>
-  </div>
-  <script>
-    // Show fallback message if module imports fail (i.e., opened directly without Vite)
-    window.addEventListener('error', function(e) {
-      if (e.message && (e.message.includes('import') || e.message.includes('module'))) {
-        document.getElementById('fallback-message').style.display = 'block';
-      }
-    });
-  </script>
-  <script type="module" src="/src/main.js" onerror="document.getElementById('fallback-message').style.display='block'"></script>
+  <script type="module" src="./src/main.js"></script>
 </body>
 </html>

@@ -2,12 +2,6 @@
 
 **Author:** Bruce Ning
 
-## How to Run
-
-```
-npm install
-npm run dev
-```
 
 ## File Structure
 
